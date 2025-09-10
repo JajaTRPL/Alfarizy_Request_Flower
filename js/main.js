@@ -3,7 +3,7 @@ onload = () => {
   const c = setTimeout(() => {
     document.body.classList.remove("not-loaded");
 
-    const titles = ('I LOVE YOU, SARAH KHAIRA').split('')
+    const titles = ('Abigail Angeline Sama kata katanya ganti cepet sembuh ya Sayang').split('')
     const titleElement = document.getElementById('title-flower');
     let index = 0;
 
